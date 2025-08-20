@@ -1,0 +1,74 @@
+body{
+    background-image: url("emma-swoboda-rJQZ1yYo-pg-unsplash.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+h1{
+    text-align: center;
+    color: white ;
+}
+.table{
+    background-color: aliceblue;
+    margin: 33px auto;
+    height: 750px;
+    width: 1000px;
+    border-radius: 5px;
+}
+p{
+    text-align: center;
+    padding-top: 10px;
+    color: grey;
+}
+table{
+    padding-left: 140px;
+}
+td {
+  padding: 10px;
+}
+td:first-child{
+    text-align: right;
+    font-weight: bold;
+    padding-right: 15px;
+}
+input[type="text"],
+input[type="email"],
+input[type="number"],
+select {
+    width: 95%;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+textarea {
+    width: 95%;
+    height: 80px;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    resize:none;
+}
+
+
+
+input[type="radio"],input[type="checkbox"]{
+  margin-right: 8px;
+}
+
+.sub{
+    text-align: center;
+    margin-top: 17px;
+}
+
+input[type="submit"] {
+    background-color: lightseagreen;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+input[type="submit"]:hover{
+    background-color: rgb(6, 171, 226);
+}
